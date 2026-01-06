@@ -1,0 +1,15 @@
+idf_component_register(
+    SRCS 
+        "main.c"
+        "ota.c"
+        "wifi.c"
+        "device_config.c"
+        "provisioning.c"
+        "spi.c"
+        "led_driver.c"
+    INCLUDE_DIRS 
+        "."
+        "Include"
+    EMBED_FILES
+        "TLS_Keys/ca.crt"
+)
